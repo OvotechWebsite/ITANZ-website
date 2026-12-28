@@ -1,5 +1,16 @@
 export const investorDocuments = [
 	{
+		"title": "Board's Statement on Gender Pay Gap - Year Ended June 30, 2026",
+		"slug": "gender-pay-gap-statement-2026",
+		"category": "Corporate Announcement",
+		"year": "2026",
+		"fileUrl": "/downloads/investor-relations/Gender-Pay-Gap-Statement-2026.pdf",
+		"fileType": "PDF",
+		"fileSize": "336 KB",
+		"assetType": "pdf",
+		"viewUrl": "/legal/gender-pay-gap-statement-2026/"
+	},
+	{
 			"title": "Corporate Briefing Session (CBS) Presentation - November 16, 2026",
 			"slug": "corporate-briefing-session-presentation-november-16-2026",
 			"category": "Corporate Announcement",
