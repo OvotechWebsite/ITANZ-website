@@ -10,7 +10,7 @@ const governanceTabs = [
 		sections: [
 			{
 				title: "Board of Directors",
-				count: "7 members",
+				count: "6 members",
 				columns: ["Name", "Designation", "Category"],
 				rows: [
 					[
@@ -49,12 +49,6 @@ const governanceTabs = [
 						"Independent Director",
 						"Brings independent judgement to board and committee responsibilities, including governance, remuneration and long-term organisational accountability.",
 					],
-					[
-						"Hibatullah Khan",
-						"Director",
-						"Non-Executive Director",
-						"Provides non-executive oversight and governance perspective to support responsible decision-making and sustainable corporate growth.",
-					],
 				],
 			},
 			{
@@ -76,12 +70,11 @@ const governanceTabs = [
 			},
 			{
 				title: "Audit Committee",
-				count: "4 members",
+				count: "3 members",
 				columns: ["Name", "Committee Role"],
 				rows: [
 					["Muhammad Yousuf", "Chairperson / Independent Director"],
 					["Amir Raza Khan", "Member / Independent Director"],
-					["Hibatullah Khan", "Member / Non-Executive Director"],
 					["Amer Khan", "Member / Non-Executive Director"],
 				],
 			},
